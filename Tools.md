@@ -4,7 +4,7 @@
 * [Codeship](https://codeship.com/)
 
 ## Cloud Service
-* [Email API Service](https://www.mailgun.com/)
+* [Mailgun Email API Service](https://www.mailgun.com/)
 
 ## Reference
 * [Github Integrations](https://github.com/integrations)

@@ -1,4 +1,4 @@
-|board|promote|
+|board|increase|
 |-----|-------|
 |ezsoft|100|
 |jay|500|

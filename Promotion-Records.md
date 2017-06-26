@@ -9,3 +9,4 @@
 |2017/06/24|lifeismoney|1200|
 | |C_Chat| |
 | |KR_Entertain| |
+| |Tech_Job| |

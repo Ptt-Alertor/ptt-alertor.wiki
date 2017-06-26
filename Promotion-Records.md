@@ -7,3 +7,5 @@
 |2017/06/20|pttearnmoney|20|
 |2017/06/22|lol|100|
 |2017/06/24|lifeismoney|1200|
+| |C_Chat| |
+| |KR_Entertain| |

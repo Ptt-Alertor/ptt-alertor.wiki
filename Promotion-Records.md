@@ -7,8 +7,11 @@
 |2017/06/20|[pttearnmoney](https://www.ptt.cc/bbs/PttEarnMoney/M.1497965481.A.413.html)|20|1130|
 |2017/06/22|[lol](https://www.ptt.cc/bbs/LoL/M.1498145231.A.669.html)|100|1230|
 |2017/06/24|[lifeismoney](https://www.ptt.cc/bbs/Lifeismoney/M.1498294365.A.F6B.html)|1700|2930|
-| |[KR_Entertain](https://www.ptt.cc/bbs/KR_Entertain/M.1498566505.A.72D.html)| | |
-| |[KoreaDrama](https://www.ptt.cc/bbs/KoreaDrama/M.1498577221.A.162.html)| | |
-| |[KoreaStar](https://www.ptt.cc/bbs/KoreaStar/M.1498577348.A.146.html)| | |
+|2017/06/27|[KR_Entertain](https://www.ptt.cc/bbs/KR_Entertain/M.1498566505.A.72D.html)| | |
+|2017/06/27|[KoreaDrama](https://www.ptt.cc/bbs/KoreaDrama/M.1498577221.A.162.html)| | |
+|2017/06/27|[KoreaStar](https://www.ptt.cc/bbs/KoreaStar/M.1498577348.A.146.html)| | |
+| |part-time| | | 
+| |mobilesales| | |
+| |steam| | |
 | |C_Chat| | |
 | |Tech_Job| | |

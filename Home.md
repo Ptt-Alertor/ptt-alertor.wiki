@@ -11,6 +11,11 @@
 ## 2017/06/24
 
 * Registered User 2000
+* Release Top Rank
+
+## 2017/06/22
+
+* Release Batch Delete Feature
 
 ## 2017/06/20
 

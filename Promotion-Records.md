@@ -14,4 +14,5 @@
 |2017/06/30|[part-time](https://www.ptt.cc/bbs/part-time/M.1498814300.A.370.html)|300|3600|with mobilecomm|
 | |C_Chat| | |
 | |steam| | |
+| |PlayStation| | |
 | |Tech_Job| | |

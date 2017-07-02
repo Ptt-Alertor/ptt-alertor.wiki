@@ -1,1 +1,4 @@
-Welcome to the ptt-alertor wiki!
+# Timeline
+
+## 2017/06/13
+* Beta

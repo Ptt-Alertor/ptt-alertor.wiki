@@ -10,8 +10,8 @@
 |2017/06/27|[KR_Entertain](https://www.ptt.cc/bbs/KR_Entertain/M.1498566505.A.72D.html)|370|3300|3 boards|
 |2017/06/27|[KoreaDrama](https://www.ptt.cc/bbs/KoreaDrama/M.1498577221.A.162.html)|370|3300|3 boards|
 |2017/06/27|[KoreaStar](https://www.ptt.cc/bbs/KoreaStar/M.1498577348.A.146.html)|370|3300|3 boards|
-|2017/06/30|[MobileComm](https://www.ptt.cc/bbs/MobileComm/M.1498811152.A.7AA.html)| | |
-|2017/06/30|[part-time](https://www.ptt.cc/bbs/part-time/M.1498814300.A.370.html)| | | 
+|2017/06/30|[MobileComm](https://www.ptt.cc/bbs/MobileComm/M.1498811152.A.7AA.html)|300|3600|with part-time|
+|2017/06/30|[part-time](https://www.ptt.cc/bbs/part-time/M.1498814300.A.370.html)|300|3600|with mobilecomm|
 | |steam| | |
 | |C_Chat| | |
 | |Tech_Job| | |

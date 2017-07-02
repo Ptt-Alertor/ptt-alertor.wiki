@@ -12,7 +12,7 @@
 |2017/06/27|[KoreaStar](https://www.ptt.cc/bbs/KoreaStar/M.1498577348.A.146.html)|370|3300|3 boards|
 |2017/06/30|[MobileComm](https://www.ptt.cc/bbs/MobileComm/M.1498811152.A.7AA.html)|300|3600|with part-time|
 |2017/06/30|[part-time](https://www.ptt.cc/bbs/part-time/M.1498814300.A.370.html)|300|3600|with mobilecomm|
-| |C_Chat| | |
+|2017/07/02|[C_Chat](https://www.ptt.cc/bbs/C_Chat/M.1498963494.A.108.html)|70|3670||
 | |steam| | |
 | |PlayStation| | |
 | |Tech_Job| | |

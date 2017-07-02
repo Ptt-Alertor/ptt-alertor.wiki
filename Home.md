@@ -1,5 +1,9 @@
 # Timeline
 
+## 2017/06/30
+
+* Release Subscribe Push List Feature
+
 ## 2017/06/27
 
 * Registered User 3000
@@ -15,6 +19,10 @@
 ## 2017/06/16
 
 * LINE Bot With LINE Notify Release
+
+## 2017/06/15
+
+* Release subscribe Author feature
 
 ## 2017/06/13
 

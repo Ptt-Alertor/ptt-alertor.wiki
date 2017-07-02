@@ -12,6 +12,21 @@
 
 * Registered User 1000
 
+## 2017/06/16
+
+* LINE Bot With LINE Notify Release
+
 ## 2017/06/13
 
-* Beta
+* Release at EZSoft
+* Messenger Bot Release
+
+## 2017/06/02
+
+* Alpha
+* LINE Bot Develop Trial
+
+## 2017/02/22
+
+* Notify by Email
+* Modify by Restful API

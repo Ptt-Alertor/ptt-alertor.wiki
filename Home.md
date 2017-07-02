@@ -21,6 +21,10 @@
 
 * Registered User 1000
 
+## 2017/06/18
+
+* Release Advanced Keyword Matching
+
 ## 2017/06/16
 
 * LINE Bot With LINE Notify Release

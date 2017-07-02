@@ -6,11 +6,11 @@
 
 ## 2017/06/27
 
-* Registered User 3000
+* ***Registered User 3000***
 
 ## 2017/06/24
 
-* Registered User 2000
+* ***Registered User 2000***
 * Release Batch Delete Feature
 
 ## 2017/06/22
@@ -19,7 +19,7 @@
 
 ## 2017/06/20
 
-* Registered User 1000
+* ***Registered User 1000***
 
 ## 2017/06/18
 

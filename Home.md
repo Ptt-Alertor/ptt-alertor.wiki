@@ -27,6 +27,7 @@
 
 ## 2017/06/16
 
+* ***Registered User 100***
 * LINE Bot With LINE Notify Release
 
 ## 2017/06/15

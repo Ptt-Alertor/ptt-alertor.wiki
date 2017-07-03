@@ -15,6 +15,6 @@
 |2017/07/02|[C_Chat](https://www.ptt.cc/bbs/C_Chat/M.1498963494.A.108.html)|70|3670||
 |2017/07/02|[lifeismoney](https://www.ptt.cc/bbs/Lifeismoney/M.1498957992.A.FC9.html)|550|4220|Second Promote|
 |2017/07/03|Buytogether|0|4220|Blocked|
-| |Steam| | |
+|2017/07/03|[Steam](https://www.ptt.cc/bbs/Steam/M.1499066765.A.DB6.html)| | |
 | |PlayStation| | |
 | |Tech_Job| | |

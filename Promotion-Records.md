@@ -14,6 +14,7 @@
 |2017/06/30|[part-time](https://www.ptt.cc/bbs/part-time/M.1498814300.A.370.html)|300|3600|with mobilecomm|
 |2017/07/02|[C_Chat](https://www.ptt.cc/bbs/C_Chat/M.1498963494.A.108.html)|70|3670||
 |2017/07/02|[lifeismoney](https://www.ptt.cc/bbs/Lifeismoney/M.1498957992.A.FC9.html)|550|4220|Second Promote|
+|2017/07/03|Buytogether|0|4220|Blocked|
 | |Steam| | |
 | |PlayStation| | |
 | |Tech_Job| | |

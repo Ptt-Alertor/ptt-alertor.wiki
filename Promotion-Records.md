@@ -1,4 +1,4 @@
-|date|board|increase|population|PS|
+|date|board|increase|total|PS|
 |----|-----|--------|----------|--|
 |2017/06/13|[ezsoft](https://www.ptt.cc/bbs/EZsoft/M.1497363598.A.74E.html)|100|100| |
 |2017/06/16|[instant_mess](https://www.ptt.cc/bbs/Instant_Mess/M.1497622108.A.987.html)|10|110| |

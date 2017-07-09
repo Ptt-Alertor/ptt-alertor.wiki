@@ -19,5 +19,5 @@
 |2017/07/03|[PlayStation](https://www.ptt.cc/bbs/PlayStation/M.1499068711.A.86C.html)|350|4570|with steam|
 |2017/07/03|[PlayStation](https://www.ptt.cc/bbs/PlayStation/M.1499068711.A.86C.html)|350|4570|with steam|
 |2017/07/06|[Stock](https://www.ptt.cc/bbs/Stock/M.1499311422.A.207.html)|400|4970|Second Promote|
-|2017/07/08|[Lol](https://www.ptt.cc/bbs/LoL/M.1499499172.A.63B.html)|||Second Promote|
+|2017/07/08|[Lol](https://www.ptt.cc/bbs/LoL/M.1499499172.A.63B.html)|130|5100|Second Promote|
 | |Tech_Job| | |

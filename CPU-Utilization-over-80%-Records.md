@@ -9,3 +9,4 @@
 |2017/07/07|22:00|22:35|Manual Restart|
 |2017/07/08|21:30|07:20|Manual Restart|
 |2017/07/09|22:20|23:15|Manual Restart|
+|2017/07/10|19:35|23:15|Manual Restart|

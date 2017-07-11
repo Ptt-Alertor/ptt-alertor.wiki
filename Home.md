@@ -1,5 +1,9 @@
 # Timeline
 
+## 2017/07/11
+
+* Release Push Sum Notification Feature
+
 ## 2017/07/08
 
 * ***Registered User 5000***

@@ -4,7 +4,7 @@
 |2017/06/16|[instant_mess](https://www.ptt.cc/bbs/Instant_Mess/M.1497622108.A.987.html)|10|110| |
 |2017/06/17|[jay](https://www.ptt.cc/bbs/Jay/M.1497692351.A.FEE.html)|500|610| |
 |2017/06/19|[stock](https://www.ptt.cc/bbs/Stock/M.1497882643.A.B77.html)|500|1110| |
-|2017/06/20|[pttearnmoney](https://www.ptt.cc/bbs/PttEarnMoney/M.1497965481.A.413.html)|20|1130| |
+|2017/06/20|[pttearnmoney](https://www.ptt.cc/bbs/PttEarnMoney/M.1497965481.A.413.html)|20|1130|發 P 幣|
 |2017/06/22|[lol](https://www.ptt.cc/bbs/LoL/M.1498145231.A.669.html)|100|1230|發 P 幣|
 |2017/06/24|[lifeismoney](https://www.ptt.cc/bbs/Lifeismoney/M.1498294365.A.F6B.html)|1700|2930| |
 |2017/06/27|[KR_Entertain](https://www.ptt.cc/bbs/KR_Entertain/M.1498566505.A.72D.html)|370|3300|3 boards|

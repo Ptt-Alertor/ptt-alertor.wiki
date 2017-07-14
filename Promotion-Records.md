@@ -19,7 +19,7 @@
 |2017/07/03|[PlayStation](https://www.ptt.cc/bbs/PlayStation/M.1499068711.A.86C.html)|350|4570|with steam|
 |2017/07/03|[PlayStation](https://www.ptt.cc/bbs/PlayStation/M.1499068711.A.86C.html)|350|4570|with steam|
 |2017/07/06|[Stock](https://www.ptt.cc/bbs/Stock/M.1499311422.A.207.html)|400|4970|Second Promote|
-|2017/07/08|[Lol](https://www.ptt.cc/bbs/LoL/M.1499499172.A.63B.html)|130|5100|Second Promote|
+|2017/07/08|[Lol](https://www.ptt.cc/bbs/LoL/M.1499499172.A.63B.html)|130|5100|發 P 幣, Second Promote|
 |2017/07/08||200|5300||
 |2017/07/12|[PC_Shopping](https://www.ptt.cc/bbs/PC_Shopping/M.1499840830.A.D48.html)|250|5500||
 |2017/07/14|[GetMarry]()||||

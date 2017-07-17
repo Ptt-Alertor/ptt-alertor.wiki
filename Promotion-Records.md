@@ -21,4 +21,5 @@
 |2017/07/08|[Lol](https://www.ptt.cc/bbs/LoL/M.1499499172.A.63B.html)|130|5100|發 P 幣, Second Promote|
 |2017/07/08||200|5300||
 |2017/07/12|[PC_Shopping](https://www.ptt.cc/bbs/PC_Shopping/M.1499840830.A.D48.html)|250|5500||
-|2017/07/14|[GetMarry]()||||
+|2017/07/14|[GetMarry](https://www.ptt.cc/bbs/GetMarry/M.1500114603.A.6C6.html)|150|5650||
+|2017/07/17|[Beauty](https://www.ptt.cc/bbs/Beauty/M.1500271141.A.0EC.html)||||

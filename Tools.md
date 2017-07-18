@@ -7,4 +7,4 @@
 * [Mailgun Email API Service](https://www.mailgun.com/)
 
 ## Reference
-* [Github Integrations](https://github.com/integrations)
+* [Github Marketplace](https://github.com/marketplace)

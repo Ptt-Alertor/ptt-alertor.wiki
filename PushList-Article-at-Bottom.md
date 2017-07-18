@@ -6,9 +6,9 @@
 |CVS|https://www.ptt.cc/bbs/CVS/M.1480180288.A.1F1.html|
 |Tainan|https://www.ptt.cc/bbs/Tainan/M.1464690165.A.D11.html|
 |TaichungBun|https://www.ptt.cc/bbs/TaichungBun/M.1397112567.A.0EA.html|
-|KoreaStar|
+|KoreaStar|https://www.ptt.cc/bbs/KoreaStar/M.1495281975.A.EAA.html|
 |Wow|
-|Steam|
-|GetMarry|
+|Steam|https://www.ptt.cc/bbs/Steam/M.1498974448.A.3FC.html|
+|GetMarry|https://www.ptt.cc/bbs/GetMarry/M.1498911471.A.E43.html, https://www.ptt.cc/bbs/GetMarry/M.1498911499.A.8B0.html|
 |Examination|
 |Teacher|

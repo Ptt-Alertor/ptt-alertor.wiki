@@ -12,6 +12,10 @@ https://aws.amazon.com/free/faqs/?nc1=h_ls
 
 https://developers.facebook.com/docs/graph-api/advanced/rate-limiting
 
+## Telegram
+
+https://core.telegram.org/bots/faq#broadcasting-to-users
+
 ## Mailgun
 
 https://www.mailgun.com/pricing

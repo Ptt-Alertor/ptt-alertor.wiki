@@ -1,62 +1,68 @@
-# Timeline
+## Links
 
-## 2017/07/11
+* [Facebook](https://facebook.com/PttAlertor)
+* [Ptt](https://www.ptt.cc/bbs/EZsoft/M.1497363598.A.74E.html)
+* [LINE](https://page.line.me/vxl5146r)
+
+## Timeline
+
+### 2017/07/11
 
 * Release Push Sum Notification Feature
 
-## 2017/07/08
+### 2017/07/08
 
 * ***Registered User 5000***
 
-## 2017/07/02
+### 2017/07/02
 
 * ***Registered User 4000***
 
-## 2017/06/30
+### 2017/06/30
 
 * Release Subscribe Push List Feature
 
-## 2017/06/27
+### 2017/06/27
 
 * ***Registered User 3000***
 
-## 2017/06/24
+### 2017/06/24
 
 * ***Registered User 2000***
 * Release Batch Delete Feature
 
-## 2017/06/22
+### 2017/06/22
 
 * Release Top Rank
 
-## 2017/06/20
+### 2017/06/20
 
 * ***Registered User 1000***
 
-## 2017/06/18
+### 2017/06/18
 
 * Release Advanced Keyword Matching
 
-## 2017/06/16
+### 2017/06/16
 
 * ***Registered User 100***
 * LINE Bot With LINE Notify Release
 
-## 2017/06/15
+### 2017/06/15
 
 * Release subscribe Author feature
 
-## 2017/06/13
+### 2017/06/13
 
 * Release at EZSoft
 * Messenger Bot Release
 
-## 2017/06/02
+### 2017/06/02
 
 * Alpha
 * LINE Bot Develop Trial
 
-## 2017/02/22
+### 2017/02/22
 
 * Notify by Email
 * Modify by Restful API

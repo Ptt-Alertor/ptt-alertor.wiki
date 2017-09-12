@@ -6,6 +6,10 @@
 
 ## Timeline
 
+### 2017/09/12
+
+* ***Registered User 7000***
+
 ### 2017/07/25
 
 * ***Registered User 6000***

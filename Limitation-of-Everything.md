@@ -3,6 +3,9 @@
 ### AWS
 https://aws.amazon.com/free/faqs/?nc1=h_ls
 
+### Ptt
+80 QPS for stable
+
 ### Line
 
 * Line Notify

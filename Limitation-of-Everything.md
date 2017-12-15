@@ -3,6 +3,17 @@
 ### AWS
 https://aws.amazon.com/free/faqs/?nc1=h_ls
 
+#### EC2 CPU Credits
+
+**for t2.micro, the average CPU utilization for 24 hours is `12%` CPU utilization**
+> 30 credits + 6 earn credits per hour * 24 hours = 174 credits a day
+174 credits / 24 hours = 7.25 credits per hour
+7.25 credits * 10 CPU utilization / 6 credits = 12% CPU utilization
+
+CPU Credits@AWS User Guide for Linux Instances
+
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/t2-instances.html#t2-instances-cpu-credits
+
 ### Ptt
 80 QPS for stable
 

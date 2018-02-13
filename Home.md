@@ -10,6 +10,10 @@
 
 * ***Registered User 10000***
 
+### 2017/11/11
+
+* Migrate to new AWS Free Account
+
 ### 2017/09/12
 
 * ***Registered User 7000***

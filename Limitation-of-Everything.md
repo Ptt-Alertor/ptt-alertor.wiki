@@ -1,6 +1,9 @@
 ## Free Usage Limit
 
 ### AWS
+
+https://aws.amazon.com/tw/free/
+
 https://aws.amazon.com/free/faqs/?nc1=h_ls
 
 #### EC2 CPU Credits

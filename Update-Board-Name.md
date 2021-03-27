@@ -4,9 +4,9 @@
 | ------------ | ------------- |
 | b00303xxx    |               |
 | fromis_      | fromis_9      |
-| godragons    | WCDragons     |
+| godragons    | wcdragons     |
 | macshoptemp  |               |
-| produce48    | IZONE         |
+| produce48    | izone         |
 | realm        |               |
 | skt_t1       | t1            |
 | soccer       | football      |
@@ -14,16 +14,16 @@
 | #1qjltljc    |               |
 | #1qjm8m_v    |               |
 | football-rvl |               |
-| hi_3rd       | MiHoYo        |
-| keyakizaka46 | Sakurazaka46  |
-| lamigo       | Monkeys       |
+| hi_3rd       | mihoyo        |
+| keyakizaka46 | sakurazaka46  |
+| lamigo       | monkeys       |
 | ntuac97      |               |
 | ntuactivity  |               |
-| pd101japan   | JO1_PDJ       |
+| pd101japan   | jo1_pdj       |
 | realmofvalor | arenamofvalor |
 | silverlight  |               |
 | swimwear     |               |
 |              |               |
 | ?            |               |
-| pubg         | BattleRoyale  |
+| pubg         | battleroyale  |
 | taiwanjobs   |               |

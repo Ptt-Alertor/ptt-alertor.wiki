@@ -20,7 +20,7 @@
 | ntuac97      |               |
 | ntuactivity  |               |
 | pd101japan   | jo1_pdj       |
-| realmofvalor | arenamofvalor |
+| realmofvalor | arenaofvalor |
 | silverlight  |               |
 | swimwear     |               |
 |              |               |

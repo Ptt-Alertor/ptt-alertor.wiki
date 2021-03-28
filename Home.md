@@ -9,10 +9,10 @@
 
 ### 2021/03/28
 
-> 總人數：38218
-LINE: 29992, Messenger: 3659, Telegram: 4562
-BlockUser: 3280, IdleUser: 12942
-count(Board): 86774, count(Keyword): 178878, count(Author): 56025, count(PushSum): 17041
+* 總人數：38218
+* LINE: 29992, Messenger: 3659, Telegram: 4562
+* BlockUser: 3280, IdleUser: 12942
+* count(Board): 86774, count(Keyword): 178878, count(Author): 56025, count(PushSum): 17041
 
 ### 2020/08/29
 

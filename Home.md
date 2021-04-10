@@ -7,6 +7,14 @@
 
 ## Timeline
 
+### 2021/04/08 - 04/09
+
+* New 1225 account because of 股版飛哥水桶轉戰 money 版
+
+### 2021/03/30 - 04/01
+
+* New 1954 account because of 蔡依林演唱會
+
 ### 2021/03/28
 
 * 總人數：38218

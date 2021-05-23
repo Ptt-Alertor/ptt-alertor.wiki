@@ -17,6 +17,7 @@
 ### 2021/04/08 - 04/09
 
 * New 1225 account because of 股版飛哥水桶轉戰 money 版
+  * 2021/04/12 [[公告] drgon違反群組規十一依臨時板規水桶30天](https://www.ptt.cc/bbs/money/M.1618179846.A.90F.html)
 
 ### 2021/03/30 - 04/01
 

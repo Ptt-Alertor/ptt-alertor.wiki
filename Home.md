@@ -7,6 +7,13 @@
 
 ## Timeline
 
+### 2021/05/23
+
+* 總人數：46792
+* LINE: 38046, Messenger: 3660, Telegram: 5081
+* BlockUser: 3453, IdleUser: 13436
+* count(Board): 106832, count(Keyword): 188807, count(Author): 91040, count(PushSum): 18189
+
 ### 2021/04/08 - 04/09
 
 * New 1225 account because of 股版飛哥水桶轉戰 money 版

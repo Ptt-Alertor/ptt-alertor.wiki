@@ -1,3 +1,20 @@
+## 2021/06/12
+
+|  old board   |  new board   |
+| ------------ | ------------ |
+| pttsport     |              |
+| aboutmagic   | Magic_Center |
+| b94305xxx    |              |
+| homeplate    |              |
+| sportsrecall |              |
+| sportstar    |              |
+| agronomy-96  |              |
+| agronomy-96  |              |
+| football-rvl |              |
+| footballnews |              |
+| hollowframe  |              |
+| id_finance   |              |
+
 ## 2021/03/27
 
 |  old board   |   new board   |

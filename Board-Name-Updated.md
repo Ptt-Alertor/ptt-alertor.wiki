@@ -1,3 +1,7 @@
+## 2021/06/14
+
+Remove 360 Categories from Boards
+
 ## 2021/06/12
 
 |  old board   |  new board   |

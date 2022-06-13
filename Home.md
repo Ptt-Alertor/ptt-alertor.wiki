@@ -7,6 +7,14 @@
 
 ## Timeline
 
+### 2022/06/14
+
+* 總人數：51670
+* LINE: 42458, Messenger: 3660, Telegram: 5542
+* BlockUser: 4481, IdleUser: 14808
+* User: 51371, Room: 14, Group: 285
+* count(Board): 117701, count(Keyword): 214312, count(Author): 105704, count(PushSum): 19732
+
 ### 2021/05/23
 
 * 總人數：46792
